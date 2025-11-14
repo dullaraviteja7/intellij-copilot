@@ -1,0 +1,31 @@
+<idea-plugin>
+    <id>com.your.company.unique.plugin.id</id>
+    <name>Hybris Copilot</name>
+    <version>1.0</version>
+    <vendor email="support@yourcompany.com" url="http://www.yourcompany.com">Your Company</vendor>
+
+    <description><![CDATA[
+    IntelliJ plugin similar to GitHub Copilot for SAP Hybris projects.<br>
+    <em>Long description of your plugin.</em>
+    ]]></description>
+
+    <change-notes><![CDATA[
+    Initial release.<br>
+    <em>most recent changes.</em>
+    ]]>
+    </change-notes>
+
+    <!-- please see https://plugins.jetbrains.com/docs/intellij/build-number-ranges.html for description -->
+    <idea-version since-build="232" until-build="242.*"/>
+
+    <!-- please see https://plugins.jetbrains.com/docs/intellij/plugin-dependencies.html for description -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add your extensions here -->
+    </extensions>
+
+    <actions>
+        <!-- Add your actions here -->
+    </actions>
+</idea-plugin>

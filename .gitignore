@@ -1,0 +1,12 @@
+# Gradle
+.gradle
+build/
+
+# IDEA
+.idea/
+*.iml
+*.iws
+
+# Sandbox
+sandbox/
+.DS_Store
