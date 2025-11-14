@@ -1,0 +1,4 @@
+rootProject.name = 'ai-hybris-plugin'
+
+include 'intellij-plugin'
+include 'langchain4j-midlayer'

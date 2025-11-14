@@ -1,0 +1,30 @@
+plugins {
+    id 'org.jetbrains.intellij' version '1.17.3'
+    id 'java'
+}
+
+// Configure the IntelliJ plugin settings
+intellij {
+    version = '2023.2' // Target IntelliJ version
+    type = 'IC' // Community Edition
+    plugins = ['java'] // Depend on the Java plugin
+}
+
+dependencies {
+    // Dependency on the mid-layer
+    implementation project(':langchain4j-midlayer')
+
+    // HTTP client to communicate with the mid-layer
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.1'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.1'
+}
+
+// Group for this project
+group 'com.yourcompany.aihybris.plugin'
+
+// Java version
+sourceCompatibility = 11
+targetCompatibility = 11

@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Created-By: Gradle 8.8
+Build-JVM: 21.0.8 (Ubuntu 21.0.8+9-Ubuntu-0ubuntu124.04.1)
+Version: 1.0.0-SNAPSHOT
+Build-Plugin: Gradle IntelliJ Plugin
+Build-Plugin-Version: 1.17.3
+Build-OS: Linux 6.8.0 amd64
+Build-SDK: IC-2023.2

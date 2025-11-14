@@ -1,0 +1,33 @@
+<idea-plugin>
+    <id>com.yourcompany.aihybris</id>
+    <name>AI for Hybris</name>
+    <version>1.0.0</version>
+    <vendor email="support@yourcompany.com" url="http://www.yourcompany.com">Your Company</vendor>
+
+    <description><![CDATA[
+    An intelligent assistant for SAP Hybris development, providing code explanation, linting, automated fixes, and test generation.
+    ]]></description>
+
+    <!-- please see https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html
+         on how to target different products -->
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add your extensions here -->
+        <toolWindow id="AI Hybris Assistant" secondary="true" anchor="right"
+                    factoryClass="com.yourcompany.aihybris.plugin.ui.ChatToolWindowFactory"/>
+
+        <action id="aihybris.action.ExplainCode"
+                class="com.yourcompany.aihybris.plugin.actions.ExplainCodeAction"
+                text="AI: Explain This Class"
+                description="Use AI to explain the current Java class."
+                icon="AllIcons.Actions.Help">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </extensions>
+
+    <application-components>
+        <!-- Add your application components here -->
+    </application-components>
+</idea-plugin>
